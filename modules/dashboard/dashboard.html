@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huvan HR — Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <h2 class="logo">Huvan<span>HR</span></h2>
+    <nav>
+      <a href="dashboard.html" class="active">🏠 Dashboard</a>
+      <a href="../payroll/payroll.html">💼 Payroll</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1>Welcome Back, Rajat 👋</h1>
+        <p class="subtitle">Your business summary at a glance</p>
+      </div>
+      <div class="right">
+        <input type="text" class="search" placeholder="Search anything...">
+        <img src="https://i.ibb.co/JC4skwV/avatar.png" class="avatar" alt="avatar">
+      </div>
+    </header>
+
+    <section class="metrics">
+      <div class="card">
+        <span>Total Employees</span>
+        <strong id="metricEmployees">0</strong>
+      </div>
+      <div class="card">
+        <span>Total Payroll (₹)</span>
+        <strong id="metricPayroll">0</strong>
+      </div>
+      <div class="card">
+        <span>Paid Payrolls</span>
+        <strong id="metricPaid">0</strong>
+      </div>
+      <div class="card">
+        <span>Pending Payrolls</span>
+        <strong id="metricPending">0</strong>
+      </div>
+    </section>
+
+    <section class="charts">
+      <div class="chart-box">
+        <h3>Payroll Distribution</h3>
+        <canvas id="payrollChart"></canvas>
+      </div>
+      <div class="chart-box">
+        <h3>Employee Growth</h3>
+        <canvas id="growthChart"></canvas>
+      </div>
+    </section>
+
+    <section class="ai-box">
+      <h3>💡 AI Insight</h3>
+      <p id="aiInsight">Payroll payouts increased by <strong>12%</strong> this quarter. Attendance and employee satisfaction are trending up. Great job keeping the team motivated!</p>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

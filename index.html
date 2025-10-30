@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EvolvHR — Login / Signup</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main">
+    <div class="container a-container" id="a-container">
+      <form id="a-form" class="form" action="">
+        <h2 class="form_title title">Create Account</h2>
+        <div class="form__icons">
+          <img class="form__icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/google.svg" alt="g">
+          <img class="form__icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="in">
+          <img class="form__icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="t">
+        </div>
+        <span class="form__span">or use email for registration</span>
+        <input id="signup-name" class="form__input" type="text" placeholder="Full name" />
+        <input id="signup-email" class="form__input" type="text" placeholder="Email" />
+        <input id="signup-password" class="form__input" type="password" placeholder="Password" />
+        <button id="btn-signup" class="form__button button submit">SIGN UP</button>
+      </form>
+    </div>
+
+    <div class="container b-container" id="b-container">
+      <form id="b-form" class="form" action="">
+        <h2 class="form_title title">Sign In to EvolvHR</h2>
+        <div class="form__icons">
+          <img class="form__icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/google.svg" alt="g">
+          <img class="form__icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="in">
+          <img class="form__icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="t">
+        </div>
+        <span class="form__span">or use your email account</span>
+        <input id="login-email" class="form__input" type="text" placeholder="Email" />
+        <input id="login-password" class="form__input" type="password" placeholder="Password" />
+        <a class="form__link" href="#">Forgot your password?</a>
+        <button id="btn-signin" class="form__button button submit">SIGN IN</button>
+      </form>
+    </div>
+
+    <div class="switch" id="switch-cnt">
+      <div class="switch__circle"></div>
+      <div class="switch__circle switch__circle--t"></div>
+
+      <div class="switch__container" id="switch-c1">
+        <h2 class="switch__title title">Welcome Back!</h2>
+        <p class="switch__description description">To stay connected, please login with your details.</p>
+        <button class="switch__button button switch-btn">SIGN IN</button>
+      </div>
+
+      <div class="switch__container is-hidden" id="switch-c2">
+        <h2 class="switch__title title">Hello, Friend!</h2>
+        <p class="switch__description description">Enter your personal details and begin your journey with us.</p>
+        <button class="switch__button button switch-btn">SIGN UP</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
